@@ -1770,6 +1770,7 @@
 
 ## others 
 
+- [ant-research/DT-OCR](https://github.com/ant-research/DT-OCR) - 
 - [xiaowu-iot/wulabel](https://github.com/xiaowu-iot/wulabel) - 离线 AI 标注训练桌面软件 · 导入数据 → 标注 → 训练 → 评估 → 模型预标注 → 导出部署，全程本地离线
 - [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators.
 - [LukasRoom/SuperADD](https://github.com/LukasRoom/SuperADD) - Repository for the publication SuperADD
