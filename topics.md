@@ -1771,6 +1771,7 @@
 
 ## others 
 
+- [di404/lvdou-tts](https://github.com/di404/lvdou-tts) - 绿豆 TTS — 89 KB 的中文神经网络语音合成，在浏览器里离线运行
 - [ant-research/DT-OCR](https://github.com/ant-research/DT-OCR) - 
 - [xiaowu-iot/wulabel](https://github.com/xiaowu-iot/wulabel) - 离线 AI 标注训练桌面软件 · 导入数据 → 标注 → 训练 → 评估 → 模型预标注 → 导出部署，全程本地离线
 - [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators.
