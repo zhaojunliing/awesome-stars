@@ -820,6 +820,7 @@
 
 ## Python 
 
+- [di404/lvdou-tts](https://github.com/di404/lvdou-tts) - 绿豆 TTS — 89 KB 的中文神经网络语音合成，在浏览器里离线运行
 - [ant-research/DT-OCR](https://github.com/ant-research/DT-OCR) - 
 - [LukasRoom/SuperADD](https://github.com/LukasRoom/SuperADD) - Repository for the publication SuperADD
 - [beixiaocai/cface](https://github.com/beixiaocai/cface) - 人脸视觉开源框架 人脸检测/人脸识别/活体检测/人脸属性
